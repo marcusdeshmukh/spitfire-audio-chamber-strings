@@ -74,3 +74,4 @@ Yes. Pre-2026.2 sessions read their saved mic balances from the project file on 
 Spitfire Audio and Chamber Strings are trademarks of Spitfire Audio Holdings Ltd. Windows is a trademark of Microsoft Corporation. This page describes release history for the Windows version of the library and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:3d1411cd56 -->
+
